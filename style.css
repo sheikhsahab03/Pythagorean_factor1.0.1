@@ -1,0 +1,140 @@
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#141e30,#243b55);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.container{
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:15px;
+width:320px;
+text-align:center;
+backdrop-filter:blur(10px);
+}
+
+input{
+margin:8px;
+border:none;
+border-radius:8px;
+width: 95%;
+padding: 8px;
+box-sizing: border-box;
+}
+
+button,a{
+padding:10px 20px;
+background:#00c6ff;
+border:none;
+border-radius:8px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+button,a:hover{
+background:#0072ff;
+}
+
+.result{
+margin-top:15px;
+font-weight:bold;
+}
+
+
+.password-box{
+    position: relative;
+    width: 100%;
+}
+
+.password-box input{
+    padding-right: 35px;
+}
+
+.toggle-eye{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: black;
+}
+
+.dogesh-vai{
+    width: 20px;
+}
+
+
+
+
+#numbers{
+    margin-top:20px;
+    padding:20px;
+    border-radius:8px;
+}
+
+.success-title{
+    color:green;
+    margin-bottom:10px;
+}
+
+.user-info p{
+    font-size:16px;
+    margin:6px 0;
+}
+
+.highlight{
+    color:red;
+    font-weight:bold;
+}
+
+.eye-icon{
+    width:20px;
+    cursor:pointer;
+    margin-left:8px;
+    vertical-align:middle;
+}
+
+.number-inputs{
+    margin-top:15px;
+    display: inline-grid;
+}
+
+.number-inputs input{
+    padding:6px;
+    margin-right:8px;
+}
+
+.actions{
+    margin-top:12px;
+}
+
+.actions button{
+    padding:6px 14px;
+    margin-right:6px;
+    cursor:pointer;
+}
+
+.result{
+    margin-top:12px;
+    font-weight:bold;
+}
+
+.calc{
+    opacity:0;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+    padding:10px;
+    margin-top:10px;
+    border-radius:6px;
+    font-weight:500;
+}
+
+.calc.show{
+    opacity:1;
+    transform: translateY(0);
+}
